@@ -30,11 +30,25 @@ export function loginPage({ next = '/', error = false } = {}) {
   }
   .card::before { content:""; position:absolute; inset:10px; border:1.5px dashed rgba(16,32,74,.22); border-radius:3px; pointer-events:none; }
   .greet { font-family: Yellowtail, cursive; font-size: 1.9rem; color: var(--turq); margin: 0; }
+  /* Same striped "large letter" style as the homepage hero */
   h1 {
-    font-family: "Alfa Slab One", serif; font-weight: 400; margin: 0 0 6px; line-height: 1;
-    font-size: clamp(2.6rem, 11vw, 3.4rem); letter-spacing: .02em; color: var(--blue);
-    text-shadow: 3px 3px 0 var(--gold), 5px 5px 0 var(--navy);
+    position: relative; display: inline-block; margin: 4px 0 6px;
+    font-family: "Alfa Slab One", serif; font-weight: 400; line-height: 1;
+    font-size: clamp(2.3rem, 10.5vw, 3.2rem); letter-spacing: .02em; white-space: nowrap;
   }
+  h1 span { display: block; }
+  .bl-fill {
+    position: relative;
+    background: linear-gradient(180deg,
+      var(--peri) 0%, var(--peri) 28%,
+      var(--gold) 28%, var(--gold) 33%,
+      var(--turq) 33%, var(--turq) 55%,
+      var(--blue) 55%, var(--blue) 76%,
+      var(--indigo) 76%, var(--indigo) 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    -webkit-text-stroke: 1.5px var(--navy);
+  }
+  .bl-shadow { position: absolute; inset: 0; color: var(--navy); transform: translate(.06em, .06em); }
   .date { font-family: "DM Serif Display", serif; font-size: 1.2rem; margin: 10px 0 26px; }
   label { display:block; font-size:.75rem; letter-spacing:.22em; text-transform:uppercase; color:#4a5677; margin-bottom:8px; }
   input {
@@ -55,7 +69,10 @@ export function loginPage({ next = '/', error = false } = {}) {
 <body>
   <main class="card">
     <p class="greet">Greetings from</p>
-    <h1>Morro Bay</h1>
+    <h1 aria-label="Morro Bay">
+      <span class="bl-shadow" aria-hidden="true">MORRO BAY</span>
+      <span class="bl-fill" aria-hidden="true">MORRO BAY</span>
+    </h1>
     <p class="date">Jane &amp; Thomas · May 29, 2027</p>
     <form method="post" action="/login">
       <input type="hidden" name="next" value="${escapeHtml(next)}">
@@ -64,7 +81,7 @@ export function loginPage({ next = '/', error = false } = {}) {
       <button type="submit">Come on in</button>
       ${error ? '<p class="error" role="alert">That’s not quite it. Please try again.</p>' : ''}
     </form>
-    <p class="hint">You’ll find the password on your save-the-date.</p>
+    <p class="hint">You’ll find the password on your <span style="white-space:nowrap">save-the-date.</span></p>
   </main>
 </body>
 </html>`;
