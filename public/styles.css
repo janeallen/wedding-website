@@ -390,9 +390,8 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .menu-card h3 { text-align: center; font-size: 2rem; color: var(--navy); }
 .menu-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
 .course { font-size: .78rem; font-weight: 500; letter-spacing: .26em; text-transform: uppercase; color: var(--turq); margin: 0 0 .4rem; }
-.menu-cols dl { margin: 0; }
-.menu-cols dt { font-family: var(--serif); font-size: 1.2rem; color: var(--navy); margin-top: .8rem; }
-.menu-cols dd { margin: 0; color: var(--ink-soft); font-size: .93rem; line-height: 1.5; }
+.menu-cols ul { margin: 0; padding: 0; list-style: none; }
+.menu-cols li { font-family: var(--serif); font-size: 1.2rem; color: var(--navy); margin-top: .6rem; }
 @media (max-width: 640px) { .menu-cols { grid-template-columns: 1fr; } }
 
 /* ---------- Photo banner ---------- */
