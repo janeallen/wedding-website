@@ -287,7 +287,8 @@ img.snapshot { aspect-ratio: auto; }
 .c-peri   { background: linear-gradient(160deg, #a3b0f5, #7183e0); }
 .c-peri .mini-greet { color: var(--navy); }
 .c-navy   { background: linear-gradient(160deg, #1b3270, var(--navy)); }
-.photo-card { color: #9a8550; border: 10px solid #fff; }
+.photo-card { margin: 0; padding: 0; background: #fff; border: 10px solid #fff; display: flex; align-items: center; }
+.photo-card img { display: block; width: 100%; height: auto; } /* whole photo, no zoom */
 @media (max-width: 900px) { .postcards { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 580px) { .postcards { grid-template-columns: 1fr; } .mini-card { min-height: 0; } }
 
