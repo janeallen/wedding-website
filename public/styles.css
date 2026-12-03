@@ -352,7 +352,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 
 /* ---------- Photo banner ---------- */
 .photo-banner { height: clamp(260px, 42vw, 520px); }
-.photo-banner img { width: 100%; height: 100%; object-fit: cover; }
+.photo-banner img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; } /* keep faces and Thomas’s cap in frame */
 
 /* ---------- Footer ---------- */
 .footer { background: var(--navy); color: #b8c0ea; text-align: center; padding: 3.5rem 16px 3rem; font-size: .85rem; letter-spacing: .14em; }
