@@ -197,6 +197,8 @@ h3 { font-family: var(--serif); font-size: 1.5rem; }
 }
 .tilt-left { transform: rotate(-4deg); }
 .tilt-right { transform: rotate(3.5deg); }
+/* Real photos keep the shape they were cropped to; the frame border wraps around them */
+img.snapshot { aspect-ratio: auto; }
 .welcome-text { text-align: center; }
 .welcome-text p { color: var(--ink-soft); }
 .signoff { font-family: var(--script); font-size: 1.8rem; color: var(--indigo) !important; margin: .5rem 0 0; }
