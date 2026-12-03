@@ -242,6 +242,19 @@ img.snapshot { aspect-ratio: auto; }
   .day-bottom { grid-template-columns: 1fr; }
   .day-photo { max-width: 380px; }
 }
+.more-to-come {
+  max-width: 620px; margin: 3.5rem auto 0; padding: 1.6rem 1.8rem; text-align: center;
+  border: 2px dashed rgba(244,184,58,.65); border-radius: 6px;
+}
+.more-to-come p { margin: 0; color: rgba(255,255,255,.8); }
+.more-to-come .mtc-script { font-family: var(--script); font-size: 1.9rem; color: var(--gold); line-height: 1.1; }
+.more-to-come .mtc-events { font-family: var(--serif); font-size: 1.35rem; color: #fff; margin: .35rem 0 .5rem; }
+.more-to-come .mtc-events b { font-weight: inherit; white-space: nowrap; }
+.more-to-come .mtc-dot { color: var(--gold); margin: 0 .35rem; }
+@media (max-width: 560px) {
+  .more-to-come .mtc-events b { display: block; white-space: normal; }
+  .more-to-come .mtc-dot { display: none; }
+}
 .timeline { list-style: none; padding: 0; margin: 3.5rem auto 0; max-width: 620px; }
 .timeline li {
   display: grid; grid-template-columns: 4.5rem 1fr auto; gap: 1rem; align-items: baseline;
