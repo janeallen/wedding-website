@@ -232,6 +232,16 @@ img.snapshot { aspect-ratio: auto; }
 .map-link:hover { color: var(--indigo); }
 @media (max-width: 720px) { .venues { grid-template-columns: 1fr; } }
 
+.day-bottom {
+  display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(2rem, 5vw, 4rem);
+  align-items: center; margin-top: 3.5rem;
+}
+.day-bottom .timeline { margin: 0; max-width: none; }
+.day-photo { max-width: 440px; justify-self: center; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+@media (max-width: 760px) {
+  .day-bottom { grid-template-columns: 1fr; }
+  .day-photo { max-width: 380px; }
+}
 .timeline { list-style: none; padding: 0; margin: 3.5rem auto 0; max-width: 620px; }
 .timeline li {
   display: grid; grid-template-columns: 4.5rem 1fr auto; gap: 1rem; align-items: baseline;
