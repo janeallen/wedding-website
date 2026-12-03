@@ -261,6 +261,11 @@ img.snapshot { aspect-ratio: auto; }
 .travel-card:nth-child(2) { border-top-color: var(--blue); }
 .travel-card.highlight { border-top-color: var(--gold); }
 .travel-card p { color: var(--ink-soft); margin: 0 0 .8rem; }
+.travel-card .stay-label { margin: 1.2rem 0 .5rem; font-size: .75rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--turq); }
+.stay-list { list-style: none; padding: 0; margin: 0 0 1.2rem; display: grid; gap: .9rem; }
+.stay-list a { font-family: var(--serif); font-size: 1.2rem; color: var(--navy); text-decoration: none; border-bottom: 2px solid var(--gold); }
+.stay-list a:hover { color: var(--blue); }
+.stay-list span { display: block; margin-top: .2rem; color: var(--ink-soft); font-size: .93rem; line-height: 1.5; }
 .tip { background: #fff4d6; padding: .8rem 1rem; border-radius: 3px; font-size: .95rem; }
 @media (max-width: 860px) { .travel-grid { grid-template-columns: 1fr; } }
 
