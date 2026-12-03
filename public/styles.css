@@ -238,6 +238,9 @@ img.snapshot { aspect-ratio: auto; }
   align-items: center; margin-top: 3.5rem;
 }
 .day-bottom .timeline { margin: 0; max-width: none; }
+.timeline-note { margin: 1.3rem 0 0; font-size: .92rem; font-style: italic; line-height: 1.6; color: rgba(255,255,255,.65); }
+.tn-mark { color: var(--gold); }
+.timeline-note .tn-mark { color: var(--gold); font-style: normal; margin-right: .15rem; }
 .day-photo { max-width: 440px; justify-self: center; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
 @media (max-width: 760px) {
   .day-bottom { grid-template-columns: 1fr; }
