@@ -227,6 +227,7 @@ img.snapshot { aspect-ratio: auto; }
 .venue:nth-child(2) .venue-kind { color: var(--blue); }
 .venue h3 { font-size: clamp(1.7rem, 4vw, 2.2rem); margin: .1rem 0 .2rem; color: var(--navy); }
 .venue-time { margin: 0 0 1rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; font-size: .85rem; color: var(--indigo); }
+.venue-time .ish { text-transform: none; letter-spacing: .05em; }
 .venue p:not([class]) { color: var(--ink-soft); }
 .map-link { font-size: .78rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--blue); }
 .map-link:hover { color: var(--indigo); }
