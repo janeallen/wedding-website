@@ -192,8 +192,8 @@ h3 { font-family: var(--serif); font-size: 1.5rem; }
   display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center;
 }
 .snapshot {
-  aspect-ratio: 4 / 5; border: 12px solid #fff; border-bottom-width: 44px;
-  box-shadow: 0 14px 30px rgba(16,32,74,.18); position: relative; object-fit: cover; width: 100%;
+  aspect-ratio: 2 / 3; border: 12px solid #fff; border-bottom-width: 44px;
+  box-shadow: 0 14px 30px rgba(16,32,74,.18); position: relative; object-fit: cover; width: 100%; height: auto;
 }
 .tilt-left { transform: rotate(-4deg); }
 .tilt-right { transform: rotate(3.5deg); }
