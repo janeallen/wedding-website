@@ -197,10 +197,14 @@ async function adminExport(request, env) {
     });
   }
 
+  // Guests can change their reply by submitting again with the same email.
+  // By default only each email's latest reply is exported; ?all=1 includes every submission.
+  const showAll = new URL(request.url).searchParams.get('all') === '1';
   const { results } = await env.DB.prepare(`
     SELECT r.id, r.created_at, r.contact_name, r.email, r.attending, r.note,
            g.name AS guest, g.first_course, g.main_course, g.dietary
     FROM rsvps r LEFT JOIN guests g ON g.rsvp_id = r.id
+    ${showAll ? '' : 'WHERE r.id IN (SELECT MAX(id) FROM rsvps GROUP BY lower(trim(email)))'}
     ORDER BY r.id, g.id`).all();
 
   const cols = ['id', 'created_at', 'contact_name', 'email', 'attending', 'guest', 'first_course', 'main_course', 'dietary', 'note'];
@@ -214,7 +218,7 @@ async function adminExport(request, env) {
   return new Response([cols.join(','), ...rows].join('\n'), {
     headers: {
       'Content-Type': 'text/csv; charset=utf-8',
-      'Content-Disposition': 'attachment; filename="rsvps.csv"',
+      'Content-Disposition': `attachment; filename="${showAll ? 'rsvps-all-submissions' : 'rsvps'}.csv"`,
       'Cache-Control': 'no-store',
     },
   });

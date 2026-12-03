@@ -28,6 +28,8 @@ Each guest in a party picks a **first course** and a **main course**, which Wind
 
 To download all responses as a spreadsheet, go to **janeandthomas.com/admin/rsvps.csv** and sign in with any username and the `ADMIN_PASSWORD` secret.
 
+Guests can change their reply by submitting again with the same email. The spreadsheet shows only the latest reply for each email. To see every submission, including earlier ones, use **janeandthomas.com/admin/rsvps.csv?all=1**.
+
 ## Run it locally
 
 ```bash

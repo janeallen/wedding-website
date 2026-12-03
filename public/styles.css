@@ -379,6 +379,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 }
 .guest:first-child .remove-guest { display: none; }
 .rsvp-form .btn { justify-self: center; margin-top: .4rem; }
+.form-hint { margin: -.3rem 0 0; text-align: center; font-size: .9rem; font-style: italic; color: rgba(255,255,255,.7); }
 .form-status { margin: 0; text-align: center; min-height: 1.6em; color: var(--gold); font-weight: 400; }
 .form-status.error { color: #ffb4ab; }
 
