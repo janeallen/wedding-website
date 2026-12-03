@@ -81,7 +81,7 @@ export function loginPage({ next = '/', error = false } = {}) {
       <button type="submit">Come on in</button>
       ${error ? '<p class="error" role="alert">That’s not quite it. Please try again.</p>' : ''}
     </form>
-    <p class="hint">You’ll find the password on your <span style="white-space:nowrap">save-the-date.</span></p>
+    <p class="hint">You’ll find the password on your digital <span style="white-space:nowrap">save-the-date.</span></p>
   </main>
 </body>
 </html>`;
